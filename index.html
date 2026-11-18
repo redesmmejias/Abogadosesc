@@ -232,9 +232,12 @@ footer.site ul{list-style:none;display:grid;gap:6px}
 .optbar button{font:inherit;font-family:var(--mono);font-size:11px;letter-spacing:.1em;cursor:pointer;
   border:1px solid #3C3D3E;background:transparent;color:#C9C9C0;padding:5px 13px}
 .optbar button[aria-pressed="true"]{background:#E4E4DC;color:#1D1E1F;border-color:#E4E4DC}
-.optbar .extlink{margin-left:auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
+.optbar .links{margin-left:auto;display:flex;gap:7px;flex-wrap:wrap}
+.optbar .extlink{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
   color:#9A9B92;border:1px solid #3C3D3E;padding:5px 12px;text-decoration:none;white-space:nowrap}
 .optbar .extlink:hover{color:#E4E4DC;border-color:#6A6B66}
+.optbar .extlink.hi{color:#E4E4DC;border-color:#6A6B66}
+.optbar .extlink.hi:hover{background:#E4E4DC;color:#1D1E1F;border-color:#E4E4DC}
 
 /* marca de la tarjeta: C sobre dR */
 .brand2{display:flex;align-items:center;gap:15px;flex:0 0 auto}
@@ -384,7 +387,10 @@ footer.site ul{list-style:none;display:grid;gap:6px}
       <button type="button" data-opt="2" aria-pressed="false">2 &middot; Piedra</button>
       <button type="button" data-opt="3" aria-pressed="false">3 &middot; Fracción</button>
     </div>
-    <a class="extlink" href="propuesta-inicial.html" target="_blank" rel="noopener" title="Abre la propuesta de septiembre en otra pestaña"><span aria-hidden="true">&#9683;</span> Propuesta inicial &middot; A B C</a>
+    <span class="links">
+      <a class="extlink hi" href="propuesta-capitulos.html" title="Propuesta en el modelo de fn.cl"><span aria-hidden="true">&#9679;</span> 4 &middot; Capítulos</a>
+      <a class="extlink" href="propuesta-inicial.html" title="Abre la propuesta de septiembre"><span aria-hidden="true">&#9683;</span> Propuesta inicial &middot; A B C</a>
+    </span>
   </div>
 </div>
 
