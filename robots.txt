@@ -1,0 +1,11 @@
+# Sitio en revisión con el cliente. Quitar las dos líneas siguientes
+# (y el <meta name="robots"> de index.html) el día del lanzamiento público.
+User-agent: *
+Disallow: /
+
+# Páginas internas de trabajo: no indexar nunca.
+User-agent: *
+Disallow: /propuestas.html
+Disallow: /propuesta-cristal.html
+Disallow: /propuesta-capitulos.html
+Disallow: /propuesta-inicial.html

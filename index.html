@@ -1,437 +1,315 @@
 <!doctype html>
-<html lang="es" data-opt="1">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cataldo del Río | Derecho y contabilidad</title>
-<meta name="description" content="Cataldo del Río es una firma multidisciplinaria que integra el Derecho y la contabilidad en una misma organización. Tributario, corporativo, inmobiliario, litigios y arbitrajes, contabilidad y auditoría.">
+<title>Cataldo del Río — Abogados Auditores</title>
+<meta name="description" content="Cataldo del Río, abogados auditores en Santiago. Firma multidisciplinaria que integra el Derecho y la contabilidad: tributario, corporativo, inmobiliario, litigios y arbitrajes, contabilidad y auditoría.">
+<link rel="canonical" href="https://cataldodelrio.cl/">
+<!-- QUITAR esta línea el día que el sitio salga a buscadores -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Cataldo del Río">
+<meta property="og:url" content="https://cataldodelrio.cl/">
+<meta property="og:title" content="Cataldo del Río — Abogados Auditores">
+<meta property="og:description" content="Hay asuntos que requieren considerar más de una perspectiva. El Derecho y la contabilidad, en una misma organización.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0F1C2E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F1C2E'/%3E%3Ctext x='16' y='13' font-family='Georgia,serif' font-size='11' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3Crect x='8' y='15' width='16' height='2' fill='%231A56DB'/%3E%3Ctext x='16' y='27' font-family='Georgia,serif' font-size='11' fill='%23fff' text-anchor='middle'%3EdR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Familjen+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&display=swap">
 <style>
 :root{
   color-scheme: light;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-
-  --ink:#0E2A2D;
-  --ink-2:#425B5D;
-  --ink-3:#7B8E8F;
-  --paper:#F2F4F2;
-  --surface:#FFFFFF;
-  --surface-2:#E8ECE9;
-  --line:#D5DBD7;
-  --line-2:#BFC8C3;
-  --accent:#8C6230;
-  --accent-soft:#F0E7DC;
-
-  --on-dark:#FFFFFF;
-  --on-dark-2:#B7C8C7;
-  --maxw:1140px;
-  --gutter:24px;
+  --f:"Archivo",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --navy:#0F1C2E;
+  --navy-2:#16253C;
+  --navy-3:#24344F;
+  --pale:#E9F1F9;
+  --pale-2:#D7E6F3;
+  --paper:#FFFFFF;
+  --blue:#1A56DB;
+  --blue-2:#5B8DEE;
+  --ink:#0F1C2E;
+  --ink-2:#47576D;
+  --ink-3:#7D8CA1;
+  --line:#C9D9E8;
+  --line-2:#A9BFD6;
+  --maxw:1240px;
+  --gut:clamp(18px,4.2vw,56px);
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{
-  background:var(--paper);color:var(--ink);
-  font-family:var(--sans);font-size:16.5px;line-height:1.65;
-  -webkit-font-smoothing:antialiased;
-}
-h1,h2,h3,h4{font-family:var(--serif);margin:0;line-height:1.18;text-wrap:balance;font-weight:500;color:var(--ink)}
+body{background:var(--paper);color:var(--ink);font-family:var(--f);font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
 p{margin:0}
-ul{margin:0;padding:0}
+ul{margin:0;padding:0;list-style:none}
 a{color:inherit;text-decoration:none}
 img{max-width:100%}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--gutter)}
-.rule{border:0;height:1px;background:var(--line);margin:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.eyebrow .sep{color:var(--line-2);margin-inline:7px;font-weight:400}
 
-/* ---------- aviso de demostración ---------- */
-.notice{background:var(--accent-soft);border-bottom:1px solid var(--line-2)}
-.notice .wrap{display:flex;gap:14px;align-items:flex-start;padding-block:11px}
-.notice .mk{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
-  border:1px solid var(--accent);padding:2px 7px;flex:0 0 auto;margin-top:2px}
-.notice p{font-size:13.5px;color:var(--ink-2);line-height:1.5}
-.notice button{margin-left:auto;background:none;border:0;font:inherit;font-size:19px;line-height:1;cursor:pointer;color:var(--ink-3);padding:0 2px;flex:0 0 auto}
+/* ---------- barra de regreso (solo presentación) ---------- */
+.ret{background:#0A1420;color:#8696AC;border-bottom:1px solid rgba(255,255,255,.08);padding-top:env(safe-area-inset-top,0px)}
+.ret .wrap{display:flex;align-items:center;gap:12px;padding-block:8px;max-width:none}
+.ret .tg{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase}
+.ret a{margin-left:auto;font-size:11px;letter-spacing:.1em;border:1px solid #243246;padding:5px 12px;white-space:nowrap}
+.ret a:hover{color:#fff;border-color:#4A5A72}
+
+/* ---------- aviso de borrador ---------- */
+.note{background:#FFF8E6;border-bottom:1px solid #EBD9A8}
+.note .wrap{display:flex;gap:13px;align-items:flex-start;padding-block:10px}
+.note .tag{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8A6A14;
+  border:1px solid #D9BE6A;padding:2px 7px;flex:0 0 auto;margin-top:3px}
+.note p{font-size:13.5px;color:#6B5614;line-height:1.5}
+.note button{margin-left:auto;background:none;border:0;font:inherit;font-size:19px;line-height:1;cursor:pointer;color:#A08A3C;flex:0 0 auto}
 
 /* ---------- encabezado ---------- */
-header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex;align-items:center;gap:18px;min-height:82px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:13px;flex:0 0 auto}
-.brand svg{display:block;flex:0 0 auto}
-.brand .wm{display:flex;flex-direction:column;line-height:1.05}
-.brand .wm b{font-family:var(--serif);font-size:21px;font-weight:500;letter-spacing:.1em;color:var(--ink)}
-.brand .wm i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.3em;color:var(--ink-3);margin-top:6px}
-nav.main{margin-left:auto;display:flex;align-items:center;gap:2px}
-nav.main button{font:inherit;font-family:var(--sans);font-size:14px;cursor:pointer;background:none;border:0;
-  color:var(--ink-2);padding:8px 13px;border-bottom:2px solid transparent}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:18px;min-height:78px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:17px;flex:0 0 auto}
+.cdr{display:grid;justify-items:center;line-height:.82;font-weight:400;color:var(--ink);flex:0 0 auto;font-size:19px}
+.cdr .bar{display:block;width:30px;height:2.5px;background:var(--ink);margin-block:3px}
+.brand .sep{width:1px;align-self:stretch;background:var(--line)}
+.brand .wm{display:grid;gap:5px;line-height:1}
+.brand .wm b{font-size:15px;font-weight:700;letter-spacing:.09em}
+.brand .wm i{font-style:normal;font-size:9px;font-weight:500;letter-spacing:.26em;color:var(--ink-3)}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav.main button{font:inherit;font-family:var(--f);font-size:14.5px;cursor:pointer;background:none;border:0;
+  color:var(--ink-2);padding:8px 12px;border-bottom:2px solid transparent}
 nav.main button:hover{color:var(--ink)}
-nav.main button[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
-.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line-2);cursor:pointer;padding:9px 12px;color:var(--ink);font-size:15px}
-
-/* ---------- bandas ---------- */
-.page[hidden]{display:none!important}
-.band{padding-block:76px}
-.band.sm{padding-block:54px}
-.band.paper{background:var(--paper)}
-.band.white{background:var(--surface)}
-.eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-h2.sec{font-size:clamp(27px,3.6vw,40px);margin-top:16px}
-h3.sub{font-size:22px}
-.lead{font-size:19.5px;line-height:1.6;color:var(--ink-2);max-width:60ch}
-.prose{display:grid;gap:19px;max-width:66ch;color:var(--ink-2);font-size:17px}
-.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:56px;align-items:start}
+nav.main button[aria-current="page"]{color:var(--blue);font-weight:600;border-bottom-color:var(--blue)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);cursor:pointer;padding:9px 12px;color:var(--ink);font-size:14px}
 
 /* ---------- portada ---------- */
-.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-.hero .ledger{position:absolute;inset:0;opacity:.5;
-  background:
-    repeating-linear-gradient(180deg, transparent 0 43px, rgba(255,255,255,.055) 43px 44px),
-    linear-gradient(100deg, rgba(140,98,48,.26), transparent 52%);}
-.hero .vrule{position:absolute;top:0;bottom:0;left:min(58%,760px);width:1px;background:rgba(255,255,255,.14)}
-.hero .wrap{position:relative;padding-block:84px}
-.hero h1{color:#fff;font-size:clamp(28px,3.4vw,41px);font-weight:400;max-width:27ch;letter-spacing:-.005em}
-.hero h1 em{font-style:normal;color:#E0B987}
-.hero .sub{margin-top:26px;max-width:50ch;font-size:17.5px;color:#C3D2D1;line-height:1.6}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.btn{font:inherit;font-family:var(--sans);font-size:14px;font-weight:500;cursor:pointer;border:1px solid transparent;padding:13px 24px;display:inline-block}
-.btn.solid{background:var(--accent);color:#fff}
-.btn.solid:hover{background:#7A552A}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
-.btn.ghost:hover{border-color:#fff}
-.btn.dark{background:var(--ink);color:#fff}
-.btn.dark:hover{background:#17393D}
+.page[hidden]{display:none!important}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:stretch}
+.hero .lft{padding:clamp(40px,6vw,76px) clamp(18px,4vw,60px) clamp(34px,5vw,58px) var(--gut);
+  display:flex;flex-direction:column;justify-content:center;min-height:clamp(430px,64vh,580px)}
+.hero .eyebrow{color:var(--blue-2)}
+.htrack{position:relative}
+.hsl{display:none}
+.hsl.on{display:block}
+/* el titular vive dentro de la fracción del logotipo */
+.frac h1{font-size:clamp(34px,5.4vw,70px);color:#fff}
+.frac .num{display:block;font-weight:300}
+.frac .rule{display:block;height:4px;background:var(--blue-2);margin:14px 0;width:min(100%,8.6em);max-width:100%}
+.frac .den{display:block;font-weight:800}
+.hero .sub{margin-top:22px;font-size:clamp(16.5px,1.8vw,21px);font-weight:500;color:#C8D7EA}
+.hero .bd{margin-top:16px;font-size:15px;line-height:1.66;color:#92A5BE;max-width:46ch}
+.hero .act{margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-family:var(--f);font-size:14.5px;font-weight:600;
+  cursor:pointer;border:1px solid transparent;padding:13px 24px}
+.btn.gh{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.gh:hover{background:#fff;color:var(--navy)}
+.btn.sol{background:var(--blue);color:#fff}
+.btn.sol:hover{background:#1446B4}
+.btn.dk{background:var(--navy);color:#fff}
+.btn.dk:hover{background:var(--navy-2)}
+.hnav{margin-top:34px;display:flex;align-items:center;gap:18px}
+.hnav .cnt{font-size:12.5px;letter-spacing:.14em;color:#7E92AC;font-variant-numeric:tabular-nums}
+.hnav button{background:none;border:0;cursor:pointer;color:#fff;font-size:19px;line-height:1;padding:5px 7px;opacity:.6}
+.hnav button:hover{opacity:1}
 
-/* ---------- las dos disciplinas ---------- */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:var(--surface)}
-.duo > div{padding:34px 32px}
-.duo > div + div{border-left:1px solid var(--line)}
-.duo .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
-.duo h3{font-size:21px;margin-top:12px}
-.duo p{margin-top:11px;font-size:15.5px;color:var(--ink-2)}
+/* lámina: hormigón, vidrio y cielo */
+.plate{position:relative;min-height:clamp(260px,42vh,580px);overflow:hidden;
+  background:linear-gradient(176deg,#8FB6D8 0%,#B9D2E6 42%,#D7E4EE 100%)}
+.plate i{position:absolute;display:block}
+.plate .p1{inset:-6% -12% -2% 24%;background:linear-gradient(118deg,#9AA3AB,#6E7A86 58%,#525C67);
+  clip-path:polygon(28% 0,100% 0,100% 100%,0 100%,0 34%)}
+.plate .p2{inset:14% 40% -8% -6%;background:linear-gradient(145deg,#C3CAD1,#8B959F);
+  clip-path:polygon(0 18%,100% 0,100% 100%,0 100%)}
+.plate .p3{inset:34% -4% -10% 46%;background:linear-gradient(160deg,rgba(32,54,82,.82),rgba(20,36,58,.94));
+  clip-path:polygon(16% 0,100% 22%,100% 100%,0 100%)}
+.plate .gl{inset:0;background:repeating-linear-gradient(104deg, rgba(255,255,255,.10) 0 1px, transparent 1px 26px)}
+/* monograma gigante, con la misma barra del titular */
+.plate .mono{position:absolute;right:clamp(14px,4vw,52px);top:50%;transform:translateY(-50%);z-index:3;
+  display:grid;justify-items:center;line-height:.78;color:#fff;font-weight:400;
+  font-size:clamp(58px,9.4vw,132px);text-shadow:0 2px 30px rgba(10,20,34,.35)}
+.plate .mono .bar{display:block;width:1.35em;height:.085em;background:#fff;margin-block:.07em;
+  box-shadow:0 2px 24px rgba(10,20,34,.3)}
 
-/* ---------- áreas ---------- */
-.areas{border-top:1px solid var(--line-2)}
-.area{border-bottom:1px solid var(--line);padding-block:34px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:40px;align-items:start}
-.area .idx{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--ink-3)}
-.area h3{font-size:25px;margin-top:9px}
-.area .intro{font-size:16.5px;color:var(--ink-2)}
-.area ul{list-style:none;margin-top:17px;display:grid;gap:9px}
-.area li{position:relative;padding-left:21px;font-size:15.5px;color:var(--ink-2)}
-.area li::before{content:"";position:absolute;left:0;top:11px;width:11px;height:1px;background:var(--accent)}
+/* tríada bajo la portada */
+.trio{background:var(--pale);border-bottom:1px solid var(--line)}
+.trio .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.trio button{display:flex;align-items:center;gap:14px;background:none;border:0;cursor:pointer;font:inherit;
+  font-family:var(--f);padding:28px 22px;text-align:left;color:var(--ink);border-left:1px solid var(--line)}
+.trio button:first-child{border-left:0;padding-left:0}
+.trio button:hover{background:var(--pale-2)}
+.trio .n{font-size:20px;font-weight:300;color:var(--blue);letter-spacing:-.02em}
+.trio .t{font-size:17.5px;font-weight:700;letter-spacing:-.02em}
+.trio .ar{margin-left:auto;color:var(--blue);font-size:15px}
 
-.agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
-.areacard{background:var(--surface);border:1px solid var(--line);padding:26px 24px}
-.areacard .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--ink-3)}
-.areacard h3{font-size:19px;margin-top:10px}
-.areacard p{margin-top:9px;font-size:15px;color:var(--ink-2)}
+/* ---------- secciones interiores ---------- */
+.band{padding-block:clamp(46px,7vh,86px)}
+.band.pale{background:var(--pale)}
+.band.white{background:var(--paper)}
+.phead{padding-block:clamp(34px,5vh,56px) 0}
+h2.big{font-size:clamp(30px,4.6vw,54px);font-weight:700;margin-top:13px}
+.sub2{margin-top:13px;font-size:clamp(16px,1.8vw,19.5px);color:var(--ink-2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4.4vw,62px);align-items:start}
+.prose{display:grid;gap:17px;color:var(--ink-2);font-size:16px;line-height:1.72;max-width:58ch}
+.quote{margin-top:28px;border-top:4px solid var(--blue);padding-top:18px;max-width:30ch}
+.quote p{font-size:clamp(19px,2.3vw,25px);font-weight:700;letter-spacing:-.02em;color:var(--ink);line-height:1.26}
+.quote .af{margin-top:13px;font-size:15px;font-weight:400;color:var(--ink-2);line-height:1.66;max-width:46ch}
+.pl{min-height:clamp(230px,34vh,420px)}
 
-/* ---------- equipo ---------- */
-.people{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;align-items:start}
-.person{background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:168px minmax(0,1fr)}
-.portrait{background:var(--surface-2);border-right:1px solid var(--line);position:relative;display:grid;place-items:center;min-height:216px;
-  background-image:repeating-linear-gradient(180deg, transparent 0 25px, rgba(14,42,45,.045) 25px 26px)}
-.portrait span{font-family:var(--serif);font-size:33px;color:var(--ink-3);letter-spacing:.05em}
-.portrait .ph{position:absolute;bottom:9px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-.person .info{padding:24px 26px 26px}
-.person h3{font-size:21px}
-.person .role{font-family:var(--mono);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-top:7px}
-.person .mail{font-size:13.5px;color:var(--ink-3);margin-top:6px;word-break:break-all}
-.fields{margin-top:19px;display:grid;gap:14px}
-.field{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:start}
-.field dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3);padding-top:4px}
-.field dd{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.55}
-.field dd ul{list-style:none;display:grid;gap:4px}
-.pend{color:var(--ink-3);font-style:italic;border-bottom:1px dashed var(--line-2);padding-bottom:1px}
-.tmplnote{background:var(--accent-soft);border:1px solid var(--line-2);padding:18px 22px;font-size:14.5px;color:var(--ink-2);display:grid;gap:7px}
-.tmplnote b{font-family:var(--mono);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:500}
+/* índice de áreas */
+.aidx{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);margin-top:34px}
+.aidx button{flex:1 1 auto;min-width:150px;display:flex;gap:11px;align-items:baseline;background:none;border:0;
+  border-right:1px solid var(--line);cursor:pointer;font:inherit;font-family:var(--f);padding:17px 16px;text-align:left;color:var(--ink)}
+.aidx button:last-child{border-right:0}
+.aidx button:hover{background:var(--pale-2)}
+.aidx .n{font-size:13px;color:var(--ink-3);font-weight:500}
+.aidx .t{font-size:15px;font-weight:600;letter-spacing:-.015em}
 
-/* ---------- contacto ---------- */
-.cform{display:grid;gap:17px;grid-template-columns:1fr 1fr}
-.cform .full{grid-column:1/-1}
-label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:7px}
-input,select,textarea{width:100%;font:inherit;font-family:var(--sans);font-size:15.5px;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);padding:12px 13px;border-radius:0}
-textarea{min-height:132px;resize:vertical}
-.sent{background:var(--accent-soft);border:1px solid var(--accent);padding:16px 18px;font-size:15px;color:var(--ink)}
-.cdata{display:grid;gap:19px;margin-top:30px}
-.cdata .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
-.cdata .v{font-size:16px;color:var(--ink-2);margin-top:5px}
+/* áreas alternadas */
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(24px,4.4vw,58px);
+  align-items:center;padding-block:clamp(34px,5vh,58px);border-top:1px solid var(--line)}
+.area:nth-child(even) .txt{order:2}
+.area:nth-child(even) .pl{order:1}
+.area .hd{display:flex;align-items:baseline;gap:15px}
+.area .hd .n{font-size:clamp(23px,3vw,33px);font-weight:300;color:var(--ink-3)}
+.area h3{font-size:clamp(22px,2.9vw,33px);font-weight:700}
+.area .d{margin-top:13px;color:var(--ink-2);font-size:15.5px;line-height:1.68;max-width:52ch}
+.area ul{margin-top:15px;display:grid;gap:8px}
+.area li{position:relative;padding-left:21px;font-size:15px;color:var(--ink-2);line-height:1.58}
+.area li::before{content:"";position:absolute;left:0;top:10px;width:9px;height:9px;border:1.5px solid var(--blue);border-radius:50%}
+.disc{margin-top:17px;display:flex;flex-wrap:wrap;gap:9px}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line-2);padding:5px 11px;
+  font-size:10.5px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)}
+.chip i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--line-2)}
+.chip.on{color:var(--blue);border-color:var(--blue)}
+.chip.on i{background:var(--blue);border-color:var(--blue)}
 
-/* ---------- pie ---------- */
-footer.site{background:var(--ink);color:var(--on-dark-2)}
-footer.site .wrap{padding-block:56px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
-footer.site h4{color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;margin-bottom:14px}
-footer.site p,footer.site li{font-size:14.5px;line-height:1.7}
-footer.site ul{list-style:none;display:grid;gap:6px}
-.fb b{font-family:var(--serif);font-size:23px;font-weight:500;letter-spacing:.1em;color:#fff;display:block}
-.fb i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.28em;color:rgba(255,255,255,.5);display:block;margin-top:7px}
-.legal{border-top:1px solid rgba(255,255,255,.13)}
-.legal .wrap{padding-block:19px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;font-size:12.5px;color:rgba(255,255,255,.55)}
+/* equipo */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px);margin-top:34px}
+.pc{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;text-align:left;
+  cursor:pointer;font:inherit;font-family:var(--f);padding:0}
+.pc:hover{border-color:var(--blue)}
+.pc .ph{aspect-ratio:4/5;background:linear-gradient(168deg,var(--pale-2),#B9CCDF);display:grid;place-items:center;position:relative}
+.pc .ph span{font-size:clamp(28px,3.6vw,42px);font-weight:300;color:#6E8199}
+.pc .ph em{position:absolute;bottom:9px;left:0;right:0;text-align:center;font-style:normal;font-size:8.5px;
+  font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#6E8199}
+.pc .in{padding:18px 20px 22px;display:grid;gap:5px}
+.pc h3{font-size:18.5px;font-weight:700}
+.pc .rl{font-size:14px;color:var(--ink-2)}
+.pc .vp{margin-top:9px;font-size:13.5px;font-weight:600;color:var(--blue)}
+.tnote{margin-top:20px;font-size:13px;color:var(--ink-3)}
 
-@media (max-width:960px){
-  .agrid{grid-template-columns:repeat(2,1fr)}
-  .split{grid-template-columns:1fr;gap:32px}
-  .people{grid-template-columns:1fr}
-  footer.site .wrap{grid-template-columns:1fr 1fr}
+/* ficha de perfil */
+.bc{font-size:14px;color:var(--ink-2);padding-block:22px 0}
+.bc b{color:var(--blue);font-weight:600;cursor:pointer}
+.prof{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(26px,4vw,58px);align-items:start;padding-block:26px}
+.prof .ph{aspect-ratio:4/5;background:linear-gradient(168deg,var(--pale-2),#B9CCDF);display:grid;place-items:center;position:relative}
+.prof .ph span{font-size:52px;font-weight:300;color:#6E8199}
+.prof .ph em{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-style:normal;font-size:8.5px;
+  font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:#6E8199}
+.prof h2{font-size:clamp(27px,3.4vw,38px);font-weight:700;margin-top:22px}
+.prof .rl{margin-top:9px;font-size:17px;color:var(--blue)}
+.prof .back{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;color:var(--blue);
+  font-weight:600;background:none;border-left:0;border-right:0;border-bottom:0;cursor:pointer;font-family:var(--f);text-align:left;padding-inline:0}
+.blocks{background:var(--pale);padding:clamp(22px,3vw,38px);position:relative}
+.blocks::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--blue) 0 18%,var(--navy) 18% 100%)}
+.blk{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;padding-block:22px;border-top:1px solid var(--line)}
+.blk:first-child{border-top:0;padding-top:4px}
+.blk .n{font-size:15px;font-weight:600;color:var(--blue);padding-top:7px}
+.blk h3{font-size:clamp(20px,2.4vw,26px);font-weight:700}
+.blk .pr{margin-top:11px;font-size:15.5px;color:var(--ink-2)}
+.blk .pr .pipe{color:var(--line-2);margin-inline:9px}
+.blk ol{margin:13px 0 0;padding:0;list-style:none;display:grid;gap:11px}
+.blk ol b{display:block;font-size:15px;font-weight:700;line-height:1.35}
+.blk ol span{display:block;font-size:14px;color:var(--ink-2);line-height:1.45}
+
+/* contacto */
+.cgrid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.1fr);align-items:stretch;min-height:clamp(380px,56vh,580px)}
+.cform{background:var(--pale);padding:clamp(28px,4.4vw,64px)}
+.cform .num{font-size:clamp(21px,2.6vw,30px);font-weight:700}
+.cform .rl2{height:4px;background:var(--navy);margin:11px 0 24px}
+.cform h2{font-size:clamp(30px,4.6vw,56px);font-weight:300}
+.cform h2 b{font-weight:800}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.fg .full{grid-column:1/-1}
+label{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:7px}
+input,textarea{width:100%;font:inherit;font-family:var(--f);font-size:16px;color:var(--ink);background:transparent;
+  border:0;border-bottom:1.5px solid var(--line-2);padding:9px 2px;border-radius:0}
+input:focus,textarea:focus{border-bottom-color:var(--blue);outline:none}
+textarea{min-height:96px;resize:vertical}
+.sent{background:#fff;border:1px solid var(--blue);padding:16px 18px;font-size:15px;margin-top:22px}
+.cdata{margin-top:26px;font-size:14.5px;color:var(--ink-2);line-height:1.75}
+
+footer.end{background:var(--navy);color:#8FA2BA}
+footer.end .wrap{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-block:24px}
+footer.end .wm2{display:flex;align-items:baseline;gap:13px}
+footer.end .wm2 b{color:#fff;font-size:14.5px;font-weight:700;letter-spacing:.08em}
+footer.end .wm2 i{font-style:normal;font-size:9px;font-weight:500;letter-spacing:.24em}
+footer.end .ln{flex:1 1 60px;height:1px;background:rgba(255,255,255,.3);min-width:30px}
+footer.end .mt{font-size:13px}
+footer.end .mt b{color:#fff;font-weight:600}
+
+.area:nth-of-type(2) .plate{background:linear-gradient(170deg,#7FA9CE,#AFCADF 46%,#D2E0EB)}
+.area:nth-of-type(2) .plate .p1{clip-path:polygon(0 0,100% 10%,100% 100%,0 100%)}
+.area:nth-of-type(2) .plate .p3{clip-path:polygon(0 14%,100% 0,100% 100%,22% 100%)}
+.area:nth-of-type(3) .plate{background:linear-gradient(188deg,#9BC0DC,#C6D9E8 54%,#DEE8F0)}
+.area:nth-of-type(3) .plate .p1{clip-path:polygon(46% 0,100% 0,100% 100%,0 100%,0 62%)}
+.area:nth-of-type(3) .plate .p2{clip-path:polygon(0 0,100% 26%,100% 100%,0 100%)}
+.area:nth-of-type(4) .plate{background:linear-gradient(162deg,#89B2D4,#BCD3E4 50%,#D9E5EE)}
+.area:nth-of-type(4) .plate .p1{clip-path:polygon(0 22%,100% 0,100% 100%,0 100%)}
+.area:nth-of-type(4) .plate .p3{clip-path:polygon(0 0,74% 30%,100% 100%,0 100%)}
+.area:nth-of-type(5) .plate{background:linear-gradient(182deg,#94B9D7,#C0D6E7 48%,#DCE7EF)}
+.area:nth-of-type(5) .plate .p1{clip-path:polygon(12% 0,100% 18%,100% 100%,0 100%)}
+.area:nth-of-type(5) .plate .p2{clip-path:polygon(0 32%,100% 6%,100% 100%,0 100%)}
+
+@media (max-width:900px){
+  .hero .grid{grid-template-columns:1fr}
+  .hero .lft{min-height:0;padding-inline:var(--gut)}
+  .plate{min-height:280px}
+  .two,.area,.cgrid{grid-template-columns:1fr}
+  .area:nth-child(even) .txt,.area:nth-child(even) .pl{order:0}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .prof{grid-template-columns:1fr}
+  .prof .ph{max-width:280px}
+  .trio .wrap{grid-template-columns:1fr}
+  .trio button{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .trio button:first-child{border-top:0}
 }
-@media (max-width:760px){
-  :root{--gutter:18px}
+@media (max-width:640px){
   .burger{display:block}
-  nav.main{display:none;order:4;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:8px}
+  nav.main{display:none;order:4;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:6px}
   nav.main.open{display:block}
   nav.main button{display:block;width:100%;text-align:left;border-bottom:0;padding:11px 2px}
-  nav.main button[aria-current="page"]{border-left:2px solid var(--accent);padding-left:11px}
-  header.site .wrap{flex-wrap:wrap;min-height:0}
-  .hero .wrap{padding-block:58px}
-  .hero .vrule{display:none}
-  .band{padding-block:52px}
-  .agrid{grid-template-columns:1fr}
-  .duo{grid-template-columns:1fr}
-  .duo > div + div{border-left:0;border-top:1px solid var(--line)}
-  .area{grid-template-columns:1fr;gap:16px}
-  .person{grid-template-columns:1fr}
-  .portrait{border-right:0;border-bottom:1px solid var(--line);min-height:150px}
-  .field{grid-template-columns:1fr;gap:3px}
-  .cform{grid-template-columns:1fr}
-  footer.site .wrap{grid-template-columns:1fr}
+  nav.main button[aria-current="page"]{border-left:3px solid var(--blue);padding-left:11px}
+  header.top .wrap{flex-wrap:wrap;min-height:0}
+  .team{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr}
+  .blk{grid-template-columns:1fr;gap:5px}
+  .aidx button{min-width:50%;border-bottom:1px solid var(--line)}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-
-/* ================= OPCIÓN 2 · PIEDRA ================= */
-/* Paleta tomada de la tarjeta de visita: #D6D6CC y #4C4D4F */
-:root[data-opt="2"]{
-  --serif:"Bodoni Moda",Didot,"Times New Roman",serif;
-  --ink:#2B2C2D;
-  --ink-2:#55565A;
-  --ink-3:#85867F;
-  --paper:#D6D6CC;
-  --surface:#E4E4DC;
-  --surface-2:#CBCBC0;
-  --line:#BDBDB1;
-  --line-2:#A7A79A;
-  --accent:#4C4D4F;
-  --accent-soft:#CDCDC2;
-  --on-dark:#EFEFE8;
-  --on-dark-2:#B6B6AB;
-}
-:root[data-opt="2"] h1,:root[data-opt="2"] h2,
-:root[data-opt="2"] h3,:root[data-opt="2"] h4{font-weight:400;letter-spacing:-.01em}
-:root[data-opt="2"] h2.sec{font-weight:400}
-:root[data-opt="2"] .eyebrow{color:var(--ink-2)}
-:root[data-opt="2"] nav.main button{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-:root[data-opt="2"] .btn{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase}
-:root[data-opt="2"] .areacard .k,:root[data-opt="2"] .area .idx{color:var(--ink-3)}
-
-/* barra selectora de opción */
-.optbar{background:#1D1E1F;color:#C9C9C0}
-.optbar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:9px;
-  padding-top:calc(9px + env(safe-area-inset-top,0px))}
-.optbar .lab{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#85867F}
-.optbar .set{display:flex;gap:7px;flex-wrap:wrap}
-.optbar button{font:inherit;font-family:var(--mono);font-size:11px;letter-spacing:.1em;cursor:pointer;
-  border:1px solid #3C3D3E;background:transparent;color:#C9C9C0;padding:5px 13px}
-.optbar button[aria-pressed="true"]{background:#E4E4DC;color:#1D1E1F;border-color:#E4E4DC}
-.optbar .links{margin-left:auto;display:flex;gap:7px;flex-wrap:wrap}
-.optbar .extlink{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
-  color:#9A9B92;border:1px solid #3C3D3E;padding:5px 12px;text-decoration:none;white-space:nowrap}
-.optbar .extlink:hover{color:#E4E4DC;border-color:#6A6B66}
-.optbar .extlink.hi{color:#E4E4DC;border-color:#6A6B66}
-.optbar .extlink.hi:hover{background:#E4E4DC;color:#1D1E1F;border-color:#E4E4DC}
-
-/* marca de la tarjeta: C sobre dR */
-.brand2{display:flex;align-items:center;gap:15px;flex:0 0 auto}
-.cdr{display:grid;justify-items:end;line-height:.82;font-family:var(--mono);color:var(--ink);flex:0 0 auto}
-.cdr .c{font-size:23px}
-.cdr .bar{display:block;width:30px;height:3.5px;background:var(--ink);margin-block:3px}
-.cdr .dr{font-size:23px;letter-spacing:-.01em}
-.brand2 .wm2{display:grid;gap:5px;font-family:var(--mono);line-height:1}
-.brand2 .wm2 b{font-size:12.5px;font-weight:500;letter-spacing:.2em;color:var(--ink)}
-.brand2 .wm2 i{font-style:normal;font-size:8.5px;letter-spacing:.26em;color:var(--ink-3)}
-
-/* portada por capítulos */
-#home-o2{background:var(--paper)}
-.chap{position:relative;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line)}
-.chap .tex{position:absolute;inset:0;
-  background:
-    repeating-radial-gradient(ellipse 150% 92% at 14% 118%, rgba(76,77,79,.11) 0 2px, transparent 2px 17px),
-    radial-gradient(120% 95% at 88% 4%, rgba(76,77,79,.09), transparent 64%);}
-.track{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1)}
-.slide{flex:0 0 100%;min-width:100%}
-.slide .inner{max-width:var(--maxw);margin:0 auto;padding-inline:clamp(46px,7vw,86px);
-  min-height:clamp(430px,68vh,620px);display:flex;flex-direction:column;justify-content:center;padding-block:62px;position:relative}
-.slide .num{font-family:var(--mono);font-size:21px;letter-spacing:.04em;color:var(--ink)}
-.slide hr{border:0;height:1.5px;background:var(--ink);margin:13px 0 20px;max-width:430px}
-.slide h2{font-family:var(--serif);font-size:clamp(34px,5.6vw,64px);line-height:1.04;color:var(--ink);letter-spacing:-.015em}
-.slide h2 .lt{display:block;font-weight:400}
-.slide h2 .bd{display:block;font-weight:700}
-.slide .sect{font-family:var(--mono);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-2);margin-top:20px}
-.slide .txt{margin-top:22px;max-width:46ch;font-size:16px;color:var(--ink-2);line-height:1.6}
-.slide .go{margin-top:28px;display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11px;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:4px;cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;align-self:flex-start}
-.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:none;border:0;cursor:pointer;
-  font-family:var(--mono);font-size:27px;line-height:1;color:var(--ink);opacity:.5;padding:10px 14px}
-.arrow:hover{opacity:1}
-.arrow.prev{left:4px}
-.arrow.next{right:4px}
-.dots{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;gap:9px;z-index:3}
-.dots button{width:30px;height:2px;border:0;padding:0;cursor:pointer;background:var(--line-2)}
-.dots button[aria-current="true"]{background:var(--ink)}
-.mono-mark{position:absolute;right:clamp(16px,3vw,34px);bottom:22px;z-index:3;font-family:var(--mono);
-  font-size:11px;letter-spacing:.2em;color:var(--ink-3)}
-
-@media (max-width:760px){
-  .slide .inner{padding-inline:40px;min-height:0;padding-block:52px}
-  .arrow{font-size:21px;padding:8px 6px}
-  .slide hr{max-width:200px}
-  .mono-mark{display:none}
-  .brand2 .wm2 b{font-size:10.5px;letter-spacing:.15em}
-  .cdr .c,.cdr .dr{font-size:19px}
-  .cdr .bar{width:25px}
-}
-
-/* ================= OPCIÓN 3 · FRACCIÓN ================= */
-/* El logotipo es una fracción: C sobre la barra sobre dR.
-   Esta opción convierte esa barra en la estructura del sitio. */
-:root[data-opt="3"]{
-  --serif:"Familjen Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-  --ink:#16182B;
-  --ink-2:#4F5270;
-  --ink-3:#8A8DA4;
-  --paper:#ECE8E1;
-  --surface:#F7F5F1;
-  --surface-2:#DFDBD2;
-  --line:#CFCBC2;
-  --line-2:#B5B1A7;
-  --accent:#2F43E8;
-  --accent-soft:#E1E4FC;
-  --on-dark:#FFFFFF;
-  --on-dark-2:#A8ACCB;
-}
-:root[data-opt="3"] h1,:root[data-opt="3"] h2,
-:root[data-opt="3"] h3,:root[data-opt="3"] h4{font-weight:600;letter-spacing:-.025em}
-:root[data-opt="3"] h2.sec{font-weight:600}
-:root[data-opt="3"] nav.main button{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-:root[data-opt="3"] .btn{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
-:root[data-opt="3"] .area h3,:root[data-opt="3"] .person h3,:root[data-opt="3"] .areacard h3{letter-spacing:-.02em}
-
-/* conmutación de portadas y marcas */
-#home-o2,#home-o3,.brand2,.brand3{display:none}
-:root[data-opt="2"] #home-o1,:root[data-opt="3"] #home-o1{display:none}
-:root[data-opt="2"] #home-o2{display:block}
-:root[data-opt="3"] #home-o3{display:block}
-:root[data-opt="2"] .brand1,:root[data-opt="3"] .brand1{display:none}
-:root[data-opt="2"] .brand2{display:flex}
-:root[data-opt="3"] .brand3{display:flex}
-
-/* marca de la opción 3 */
-.brand3{align-items:center;gap:14px;flex:0 0 auto}
-.cdr3{display:grid;justify-items:center;line-height:.85;font-family:var(--mono);color:var(--ink);flex:0 0 auto}
-.cdr3 .c{font-size:19px}
-.cdr3 .bar{display:block;width:34px;height:4px;background:var(--accent);margin-block:3px}
-.cdr3 .dr{font-size:19px}
-.brand3 .wm3{display:grid;gap:5px;line-height:1}
-.brand3 .wm3 b{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
-.brand3 .wm3 i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.22em;color:var(--ink-3)}
-
-/* portada: la fracción */
-.frac{background:var(--paper)}
-.frac .half{display:flex;align-items:center}
-.frac .half.top{background:var(--ink);color:#fff;min-height:clamp(190px,27vh,270px)}
-.frac .half.bot{background:var(--paper);color:var(--ink);min-height:clamp(190px,27vh,270px)}
-.frac .tag{font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:14px}
-.frac .half.top .tag{color:#9EA3D4}
-.frac .half.bot .tag{color:var(--ink-3)}
-.frac .big{font-family:var(--serif);font-size:clamp(38px,8.2vw,104px);font-weight:600;line-height:.95;letter-spacing:-.035em}
-.frac .half.top .big{color:#fff}
-.fbar{background:var(--accent);height:auto;display:flex;align-items:center;justify-content:center;padding-block:11px}
-.fbar span{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#fff}
-
-/* índice de áreas con la marca de fracción */
-.fidx{border-top:1px solid var(--line)}
-.frow{display:grid;grid-template-columns:52px 34px minmax(0,1fr) auto;gap:22px;align-items:center;
-  width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);
-  padding-block:26px;cursor:pointer;font:inherit;color:var(--ink)}
-.frow:hover{background:var(--surface)}
-.frow .n{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
-.frow .nm{font-family:var(--serif);font-size:clamp(20px,2.7vw,31px);font-weight:600;letter-spacing:-.025em}
-.frow .ar{font-family:var(--mono);font-size:15px;color:var(--accent);opacity:0;transition:opacity .2s}
-.frow:hover .ar{opacity:1}
-.fm{display:grid;justify-items:center;gap:3px}
-.fm i{display:block;width:13px;height:13px;border:1.5px solid var(--ink-3);border-radius:50%}
-.fm i.on{background:var(--accent);border-color:var(--accent)}
-.fm .ln{display:block;width:21px;height:1.5px;background:var(--ink-3)}
-.flegend{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:24px;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-.flegend span{display:inline-flex;align-items:center;gap:8px}
-.flegend b{display:inline-block;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink-3)}
-.flegend b.on{background:var(--accent);border-color:var(--accent)}
-
-@media (max-width:760px){
-  .frac .half.top,.frac .half.bot{min-height:0;padding-block:38px}
-  .frow{grid-template-columns:34px 26px minmax(0,1fr);gap:14px;padding-block:20px}
-  .frow .ar{display:none}
-  .fm i{width:11px;height:11px}
-  .fm .ln{width:17px}
-  .brand3 .wm3 b{font-size:16px}
-}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="optbar">
+<header class="top">
   <div class="wrap">
-    <span class="lab">Propuestas</span>
-    <div class="set">
-      <button type="button" data-opt="1" aria-pressed="true">1 &middot; Petróleo</button>
-      <button type="button" data-opt="2" aria-pressed="false">2 &middot; Piedra</button>
-      <button type="button" data-opt="3" aria-pressed="false">3 &middot; Fracción</button>
-    </div>
-    <span class="links">
-      <a class="extlink hi" href="propuesta-capitulos.html" title="Propuesta en el modelo de fn.cl"><span aria-hidden="true">&#9679;</span> 4 &middot; Capítulos</a>
-      <a class="extlink" href="propuesta-inicial.html" title="Abre la propuesta de septiembre"><span aria-hidden="true">&#9683;</span> Propuesta inicial &middot; A B C</a>
-    </span>
-  </div>
-</div>
-
-<div class="notice" id="notice">
-  <div class="wrap">
-    <span class="mk">Borrador</span>
-    <p>Los textos de Inicio, Quiénes somos y Áreas de práctica son los aprobados en reunión. Las fichas del equipo, los datos de contacto y las fotografías están pendientes de confirmación.</p>
-    <button type="button" id="closeNotice" aria-label="Cerrar aviso">&times;</button>
-  </div>
-</div>
-
-<header class="site">
-  <div class="wrap">
-    <a class="brand brand1" href="#inicio" data-go="home">
-      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-        <rect x="0.5" y="0.5" width="35" height="35" fill="none" stroke="#BFC8C3"></rect>
-        <rect x="10" y="8" width="4" height="20" fill="#0E2A2D"></rect>
-        <g fill="#8C6230">
-          <rect x="22" y="8" width="4" height="3"></rect>
-          <rect x="22" y="13" width="4" height="3"></rect>
-          <rect x="22" y="18" width="4" height="3"></rect>
-          <rect x="22" y="23" width="4" height="5"></rect>
-        </g>
-      </svg>
-      <span class="wm"><b>CATALDO DEL RÍO</b><i>DERECHO Y CONTABILIDAD</i></span>
+    <a class="brand" href="#inicio" data-go="home">
+      <span class="cdr"><span>C</span><span class="bar"></span><span>dR</span></span>
+      <span class="sep"></span>
+      <span class="wm"><b>CATALDO &mdash; DEL RÍO</b><i>ABOGADOS AUDITORES</i></span>
     </a>
-    <a class="brand2" href="#inicio" data-go="home">
-      <span class="cdr"><span class="c">C</span><span class="bar"></span><span class="dr">dR</span></span>
-      <span class="wm2"><b>CATALDO &mdash; del RIO</b><i>ABOGADOS AUDITORES</i></span>
-    </a>
-    <a class="brand3" href="#inicio" data-go="home">
-      <span class="cdr3"><span class="c">C</span><span class="bar"></span><span class="dr">dR</span></span>
-      <span class="wm3"><b>Cataldo del Río</b><i>ABOGADOS AUDITORES</i></span>
-    </a>
-    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">Menú</button>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menú">Menú</button>
     <nav class="main" id="nav">
       <button type="button" data-go="home" aria-current="page">Inicio</button>
-      <button type="button" data-go="firm">Quiénes somos</button>
-      <button type="button" data-go="areas">Qué hacemos</button>
-      <button type="button" data-go="team">Equipo</button>
-      <button type="button" data-go="contact">Contacto</button>
+      <button type="button" data-go="firma">Quiénes somos</button>
+      <button type="button" data-go="areas">Áreas de práctica</button>
+      <button type="button" data-go="equipo">Equipo</button>
+      <button type="button" data-go="contacto">Contacto</button>
     </nav>
   </div>
 </header>
@@ -439,568 +317,435 @@ footer.site ul{list-style:none;display:grid;gap:6px}
 <main>
 
 <!-- ===================== INICIO ===================== -->
-<div class="page" id="page-home">
-  <div id="home-o2">
-    <div class="chap">
-      <div class="tex"></div>
-      <button class="arrow prev" type="button" id="cPrev" aria-label="Capítulo anterior">&laquo;</button>
-      <button class="arrow next" type="button" id="cNext" aria-label="Capítulo siguiente">&raquo;</button>
-      <div class="track" id="cTrack">
-
-        <section class="slide">
-          <div class="inner">
-            <div class="num">01.</div>
-            <hr>
-            <h2><span class="lt">Una Firma</span><span class="bd">Multidisciplinaria</span></h2>
-            <div class="sect">Quiénes somos</div>
-            <p class="txt">El Derecho y la contabilidad dialogan para ofrecer una comprensión más completa de lo que está en juego.</p>
-            <button class="go" type="button" data-go="firm">Entrar <span aria-hidden="true">&rarr;</span></button>
-          </div>
-        </section>
-
-        <section class="slide">
-          <div class="inner">
-            <div class="num">02.</div>
-            <hr>
-            <h2><span class="lt">Cinco Áreas,</span><span class="bd">Dos Disciplinas</span></h2>
-            <div class="sect">Qué hacemos</div>
-            <p class="txt">Tributario, corporativo, inmobiliario, litigios y arbitrajes, y contabilidad y auditoría, trabajados de manera coordinada.</p>
-            <button class="go" type="button" data-go="areas">Entrar <span aria-hidden="true">&rarr;</span></button>
-          </div>
-        </section>
-
-        <section class="slide">
-          <div class="inner">
-            <div class="num">03.</div>
-            <hr>
-            <h2><span class="lt">El Cuidado</span><span class="bd">del Artesano</span></h2>
-            <div class="sect">Equipo</div>
-            <p class="txt">Estudiamos las particularidades de cada caso, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
-            <button class="go" type="button" data-go="team">Entrar <span aria-hidden="true">&rarr;</span></button>
-          </div>
-        </section>
-
-        <section class="slide">
-          <div class="inner">
-            <div class="num">04.</div>
-            <hr>
-            <h2><span class="lt">Conversemos</span><span class="bd">Su Asunto</span></h2>
-            <div class="sect">Contacto</div>
-            <p class="txt">Trabajamos junto a empresas, familias y personas, con atención a sus objetivos y a las particularidades de cada encargo.</p>
-            <button class="go" type="button" data-go="contact">Entrar <span aria-hidden="true">&rarr;</span></button>
-          </div>
-        </section>
-
-      </div>
-      <div class="dots" id="cDots">
-        <button type="button" aria-current="true" aria-label="Capítulo 1"></button>
-        <button type="button" aria-label="Capítulo 2"></button>
-        <button type="button" aria-label="Capítulo 3"></button>
-        <button type="button" aria-label="Capítulo 4"></button>
-      </div>
-      <div class="mono-mark">cdr</div>
-    </div>
-
-    <section class="band sm" style="background:var(--surface)">
-      <div class="wrap">
-        <div class="duo">
-          <div>
-            <div class="k">Derecho</div>
-            <h3>Estudio jurídico</h3>
-            <p>A cargo de Rodrigo Cataldo. Asuntos tributarios, corporativos e inmobiliarios, litigios de alta complejidad y arbitrajes.</p>
-          </div>
-          <div>
-            <div class="k">Contabilidad</div>
-            <h3>Contabilidad y auditoría</h3>
-            <p>A cargo de Octavio del Río. Contabilidad, auditoría y apoyo al análisis tributario y a las reorganizaciones empresariales.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap split">
-        <div>
-          <div class="eyebrow">Quiénes somos</div>
-          <h2 class="sec">Una firma multidisciplinaria</h2>
-        </div>
-        <div class="prose">
-          <p>Cataldo del Río nace de la unión del estudio jurídico a cargo de Rodrigo Cataldo y la oficina de contabilidad y auditoría a cargo de Octavio del Río. Somos una firma multidisciplinaria que atiende a sus distintos clientes integrando el Derecho y la contabilidad en una misma organización.</p>
-          <p>La integración del análisis jurídico y contable nos permite comprender las distintas dimensiones de un asunto y abordarlas de manera coordinada. Esta capacidad constituye un atributo diferenciador de nuestra propuesta, especialmente en materias tributarias y reorganizaciones empresariales.</p>
-          <div><a class="btn dark" href="#estudio" data-go="firm">Conocer la firma</a></div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <div id="home-o3">
-    <section class="frac">
-      <div class="half top">
-        <div class="wrap"><div class="tag">01 &mdash; Derecho</div><div class="big">Una comprensión</div></div>
-      </div>
-      <div class="fbar"><span>Cataldo del Río</span></div>
-      <div class="half bot">
-        <div class="wrap"><div class="tag">02 &mdash; Contabilidad</div><div class="big">más completa</div></div>
-      </div>
-    </section>
-
-    <section class="band sm" style="background:var(--surface)">
-      <div class="wrap split">
-        <div>
-          <div class="eyebrow">Quiénes somos</div>
-          <h2 class="sec">Dos disciplinas,<br>una organización</h2>
-        </div>
-        <div class="prose">
-          <p>Hay asuntos que requieren considerar más de una perspectiva. En Cataldo del Río, el Derecho y la contabilidad dialogan para ofrecer una comprensión más completa de lo que está en juego.</p>
-          <p>Trabajamos junto a empresas, familias y personas, con atención a sus objetivos y a las particularidades de cada encargo. La dedicación guía nuestra manera de ejercer.</p>
-          <div><a class="btn solid" href="#estudio" data-go="firm">Conocer la firma</a></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <div class="eyebrow">Qué hacemos</div>
-        <h2 class="sec">Cinco áreas</h2>
-        <div class="flegend">
-          <span><b class="on"></b> Interviene</span>
-          <span><b></b> No interviene</span>
-          <span style="text-transform:none;letter-spacing:.02em">En cada área, el círculo superior es el Derecho y el inferior la contabilidad.</span>
-        </div>
-        <div class="fidx" style="margin-top:26px">
-          <button class="frow" type="button" data-go="areas">
-            <span class="n">01</span>
-            <span class="fm"><i class="on"></i><span class="ln"></span><i class="on"></i></span>
-            <span class="nm">Tributario</span>
-            <span class="ar">&rarr;</span>
-          </button>
-          <button class="frow" type="button" data-go="areas">
-            <span class="n">02</span>
-            <span class="fm"><i class="on"></i><span class="ln"></span><i class="on"></i></span>
-            <span class="nm">Corporativo</span>
-            <span class="ar">&rarr;</span>
-          </button>
-          <button class="frow" type="button" data-go="areas">
-            <span class="n">03</span>
-            <span class="fm"><i class="on"></i><span class="ln"></span><i></i></span>
-            <span class="nm">Inmobiliario</span>
-            <span class="ar">&rarr;</span>
-          </button>
-          <button class="frow" type="button" data-go="areas">
-            <span class="n">04</span>
-            <span class="fm"><i class="on"></i><span class="ln"></span><i></i></span>
-            <span class="nm">Litigios y arbitrajes</span>
-            <span class="ar">&rarr;</span>
-          </button>
-          <button class="frow" type="button" data-go="areas">
-            <span class="n">05</span>
-            <span class="fm"><i></i><span class="ln"></span><i class="on"></i></span>
-            <span class="nm">Contabilidad y auditoría</span>
-            <span class="ar">&rarr;</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section class="band sm" style="background:var(--ink)">
-      <div class="wrap">
-        <h2 class="sec" style="color:var(--on-dark);margin-top:0;max-width:19ch">Nos inspira el cuidado con que un artesano trabaja su obra.</h2>
-        <p style="color:var(--on-dark-2);margin-top:18px;max-width:58ch">Con esa misma dedicación asumimos cada caso: estudiamos sus particularidades, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
-      </div>
-    </section>
-  </div>
-
-  <div id="home-o1">
+<div class="page" id="p-home">
   <section class="hero">
-    <div class="ledger"></div>
-    <div class="vrule"></div>
-    <div class="wrap">
-      <h1>Hay asuntos que requieren considerar más de una perspectiva. En Cataldo del Río, <em>el Derecho y la contabilidad dialogan</em> para ofrecer una comprensión más completa de lo que está en juego.</h1>
-      <p class="sub">Trabajamos junto a empresas, familias y personas, con atención a sus objetivos y a las particularidades de cada encargo. La dedicación guía nuestra manera de ejercer.</p>
-      <div class="acts">
-        <a class="btn solid" href="#areas" data-go="areas">Qué hacemos</a>
-        <a class="btn ghost" href="#contacto" data-go="contact">Contacto</a>
+    <div class="grid">
+      <div class="lft">
+        <div class="htrack">
+
+          <div class="hsl on">
+            <div class="eyebrow">01 <span class="sep">/</span> Cataldo &mdash; del Río</div>
+            <div class="frac">
+              <h1><span class="num">Una mirada</span><span class="rule"></span><span class="den">más completa.</span></h1>
+            </div>
+            <p class="sub">El Derecho y la contabilidad dialogan.</p>
+            <p class="bd">Trabajamos junto a empresas, familias y personas, con atención a sus objetivos y a las particularidades de cada encargo. La dedicación guía nuestra manera de ejercer.</p>
+            <div class="act"><button class="btn gh" type="button" data-go="firma">Conoce la firma <span aria-hidden="true">&#8599;</span></button></div>
+          </div>
+
+          <div class="hsl">
+            <div class="eyebrow">02 <span class="sep">/</span> Cataldo &mdash; del Río</div>
+            <div class="frac">
+              <h1><span class="num">Dos disciplinas,</span><span class="rule"></span><span class="den">una organización.</span></h1>
+            </div>
+            <p class="sub">Análisis jurídico y contable, coordinados.</p>
+            <p class="bd">La integración del análisis jurídico y contable nos permite comprender las distintas dimensiones de un asunto y abordarlas de manera coordinada.</p>
+            <div class="act"><button class="btn gh" type="button" data-go="areas">Áreas de práctica <span aria-hidden="true">&#8599;</span></button></div>
+          </div>
+
+          <div class="hsl">
+            <div class="eyebrow">03 <span class="sep">/</span> Cataldo &mdash; del Río</div>
+            <div class="frac">
+              <h1><span class="num">El cuidado</span><span class="rule"></span><span class="den">del artesano.</span></h1>
+            </div>
+            <p class="sub">Rigor en cada etapa del encargo.</p>
+            <p class="bd">Estudiamos las particularidades de cada caso, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
+            <div class="act"><button class="btn gh" type="button" data-go="equipo">Conoce al equipo <span aria-hidden="true">&#8599;</span></button></div>
+          </div>
+
+        </div>
+        <div class="hnav">
+          <span class="cnt" id="hcnt">01 — 03</span>
+          <button type="button" id="hp" aria-label="Anterior">&larr;</button>
+          <button type="button" id="hn" aria-label="Siguiente">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="plate" aria-hidden="true">
+        <i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i>
+        <span class="mono"><span>C</span><span class="bar"></span><span>dR</span></span>
       </div>
     </div>
   </section>
 
-  <section class="band sm white">
+  <nav class="trio" aria-label="Accesos">
     <div class="wrap">
-      <div class="duo">
-        <div>
-          <div class="k">Derecho</div>
-          <h3>Estudio jurídico</h3>
-          <p>A cargo de Rodrigo Cataldo. Asuntos tributarios, corporativos e inmobiliarios, litigios de alta complejidad y arbitrajes.</p>
-        </div>
-        <div>
-          <div class="k">Contabilidad</div>
-          <h3>Contabilidad y auditoría</h3>
-          <p>A cargo de Octavio del Río. Contabilidad, auditoría y apoyo al análisis tributario y a las reorganizaciones empresariales.</p>
-        </div>
-      </div>
+      <button type="button" data-go="firma"><span class="n">01</span><span class="t">Quiénes somos</span><span class="ar" aria-hidden="true">&#8599;</span></button>
+      <button type="button" data-go="areas"><span class="n">02</span><span class="t">Áreas de práctica</span><span class="ar" aria-hidden="true">&#8599;</span></button>
+      <button type="button" data-go="equipo"><span class="n">03</span><span class="t">Equipo</span><span class="ar" aria-hidden="true">&#8599;</span></button>
     </div>
-  </section>
+  </nav>
 
-  <section class="band paper">
-    <div class="wrap split">
+  <section class="band white">
+    <div class="wrap two">
       <div>
-        <div class="eyebrow">Quiénes somos</div>
-        <h2 class="sec">Una firma multidisciplinaria</h2>
+        <div class="eyebrow">La firma</div>
+        <h2 class="big">Una firma multidisciplinaria</h2>
+        <p class="sub2">Hay asuntos que requieren considerar más de una perspectiva.</p>
+        <div style="margin-top:26px"><button class="btn dk" type="button" data-go="firma">Conoce la firma <span aria-hidden="true">&#8599;</span></button></div>
       </div>
       <div class="prose">
         <p>Cataldo del Río nace de la unión del estudio jurídico a cargo de Rodrigo Cataldo y la oficina de contabilidad y auditoría a cargo de Octavio del Río. Somos una firma multidisciplinaria que atiende a sus distintos clientes integrando el Derecho y la contabilidad en una misma organización.</p>
-        <p>La integración del análisis jurídico y contable nos permite comprender las distintas dimensiones de un asunto y abordarlas de manera coordinada. Esta capacidad constituye un atributo diferenciador de nuestra propuesta, especialmente en materias tributarias y reorganizaciones empresariales.</p>
-        <div><a class="btn dark" href="#estudio" data-go="firm">Conocer la firma</a></div>
+        <p>Esta capacidad constituye un atributo diferenciador de nuestra propuesta, especialmente en materias tributarias y reorganizaciones empresariales.</p>
       </div>
     </div>
   </section>
-
-  <hr class="rule">
-
-  <section class="band white">
-    <div class="wrap">
-      <div class="eyebrow">Qué hacemos</div>
-      <h2 class="sec">Áreas de práctica</h2>
-      <div class="prose" style="margin-top:22px">
-        <p>Acompañamos a empresas, familias y personas en sus decisiones jurídicas y tributarias, sus operaciones corporativas e inmobiliarias y la resolución de controversias.</p>
-      </div>
-      <div class="agrid">
-        <article class="areacard"><div class="k">01</div><h3>Tributario</h3><p>Reestructuraciones y controversias tributarias, con trabajo conjunto entre abogados y profesionales de contabilidad.</p></article>
-        <article class="areacard"><div class="k">02</div><h3>Corporativo</h3><p>Fusiones y divisiones de sociedades, coordinando sus aspectos jurídicos, tributarios y contables.</p></article>
-        <article class="areacard"><div class="k">03</div><h3>Inmobiliario</h3><p>Adquisición, venta y arrendamiento de inmuebles, desde los antecedentes legales hasta los contratos.</p></article>
-        <article class="areacard"><div class="k">04</div><h3>Litigios y arbitrajes</h3><p>Representación en juicios de alta complejidad y procedimientos arbitrales.</p></article>
-        <article class="areacard"><div class="k">05</div><h3>Contabilidad y auditoría</h3><p>Servicios contables y de auditoría, con apoyo al análisis tributario y a las operaciones corporativas.</p></article>
-        <article class="areacard" style="background:var(--ink);border-color:var(--ink);display:flex;flex-direction:column;justify-content:center">
-          <h3 style="color:#fff;margin:0">Nos inspira el cuidado con que un artesano trabaja su obra.</h3>
-          <p style="color:var(--on-dark-2);margin-top:12px">Con esa misma dedicación asumimos cada caso: estudiamos sus particularidades, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
-        </article>
-      </div>
-      <div style="margin-top:30px"><a class="btn dark" href="#areas" data-go="areas">Ver el detalle de cada área</a></div>
-    </div>
-  </section>
-  </div>
 </div>
 
 <!-- ===================== QUIÉNES SOMOS ===================== -->
-<div class="page" id="page-firm" hidden>
-  <section class="band white">
+<div class="page" id="p-firma" hidden>
+  <section class="band pale">
     <div class="wrap">
-      <div class="eyebrow">Quiénes somos</div>
-      <h2 class="sec">El Derecho y la contabilidad en una misma organización</h2>
-      <div class="prose" style="margin-top:26px">
-        <p>Cataldo del Río nace de la unión del estudio jurídico a cargo de Rodrigo Cataldo y la oficina de contabilidad y auditoría a cargo de Octavio del Río. Somos una firma multidisciplinaria que atiende a sus distintos clientes integrando el Derecho y la contabilidad en una misma organización.</p>
-        <p>La integración del análisis jurídico y contable nos permite comprender las distintas dimensiones de un asunto y abordarlas de manera coordinada. Esta capacidad constituye un atributo diferenciador de nuestra propuesta, especialmente en materias tributarias y reorganizaciones empresariales.</p>
-        <p>Nos inspira el cuidado con que un artesano trabaja su obra. Con esa misma dedicación asumimos cada caso: estudiamos sus particularidades, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
+      <div class="eyebrow">01 <span class="sep">/</span> La firma</div>
+      <h2 class="big">Una firma multidisciplinaria</h2>
+      <div class="two" style="margin-top:34px">
+        <div>
+          <div class="prose">
+            <p>Cataldo del Río nace de la unión del estudio jurídico a cargo de Rodrigo Cataldo y la oficina de contabilidad y auditoría a cargo de Octavio del Río. Somos una firma multidisciplinaria que atiende a sus distintos clientes integrando el Derecho y la contabilidad en una misma organización.</p>
+            <p>La integración del análisis jurídico y contable nos permite comprender las distintas dimensiones de un asunto y abordarlas de manera coordinada. Esta capacidad constituye un atributo diferenciador de nuestra propuesta, especialmente en materias tributarias y reorganizaciones empresariales.</p>
+          </div>
+          <div class="quote">
+            <p>&ldquo;Nos inspira el cuidado con que un artesano trabaja su obra.&rdquo;</p>
+            <p class="af">Con esa misma dedicación asumimos cada caso: estudiamos sus particularidades, atendemos a los detalles y trabajamos con rigor en cada etapa.</p>
+          </div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
       </div>
     </div>
   </section>
-  <section class="band sm paper">
-    <div class="wrap">
-      <div class="duo">
-        <div>
-          <div class="k">Derecho</div>
-          <h3>Estudio jurídico</h3>
-          <p>Asesoría tributaria, corporativa e inmobiliaria, litigios de alta complejidad y arbitrajes. A cargo de Rodrigo Cataldo.</p>
-        </div>
-        <div>
-          <div class="k">Contabilidad</div>
-          <h3>Contabilidad y auditoría</h3>
-          <p>Registro contable, estados financieros, declaraciones de impuestos y auditoría. A cargo de Octavio del Río.</p>
-        </div>
+
+  <section class="band white">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">Derecho</div>
+        <h2 class="big" style="font-size:clamp(22px,2.8vw,30px)">Estudio jurídico</h2>
+        <p class="sub2" style="font-size:16px">Asesoría tributaria, corporativa e inmobiliaria, litigios de alta complejidad y arbitrajes. A cargo de Rodrigo Cataldo.</p>
       </div>
-      <div class="prose" style="margin-top:34px">
-        <p>Acompañamos a empresas, familias y personas en sus decisiones jurídicas y tributarias, sus operaciones corporativas e inmobiliarias y la resolución de controversias. Nuestra práctica incorpora servicios de contabilidad y auditoría, con especial vinculación al trabajo tributario y a las reorganizaciones empresariales y los litigios de alta complejidad.</p>
+      <div>
+        <div class="eyebrow">Contabilidad</div>
+        <h2 class="big" style="font-size:clamp(22px,2.8vw,30px)">Contabilidad y auditoría</h2>
+        <p class="sub2" style="font-size:16px">Registro contable, estados financieros, declaraciones de impuestos y auditoría. A cargo de Octavio del Río.</p>
       </div>
     </div>
   </section>
 </div>
 
-<!-- ===================== QUÉ HACEMOS ===================== -->
-<div class="page" id="page-areas" hidden>
-  <section class="band white">
+<!-- ===================== ÁREAS ===================== -->
+<div class="page" id="p-areas" hidden>
+  <section class="band pale" style="padding-bottom:0">
     <div class="wrap">
-      <div class="eyebrow">Qué hacemos</div>
-      <h2 class="sec">Áreas de práctica</h2>
-      <div class="prose" style="margin-top:22px;margin-bottom:46px">
-        <p>Acompañamos a empresas, familias y personas en sus decisiones jurídicas y tributarias, sus operaciones corporativas e inmobiliarias y la resolución de controversias. Nuestra práctica incorpora servicios de contabilidad y auditoría, con especial vinculación al trabajo tributario y a las reorganizaciones empresariales y los litigios de alta complejidad.</p>
+      <div class="two">
+        <div>
+          <div class="eyebrow">Nuestra práctica</div>
+          <h2 class="big">Áreas de práctica</h2>
+          <p class="sub2" style="font-size:16px;max-width:54ch">Acompañamos a empresas, familias y personas en sus decisiones jurídicas y tributarias, sus operaciones corporativas e inmobiliarias y la resolución de controversias. Nuestra práctica incorpora servicios de contabilidad y auditoría, con especial vinculación al trabajo tributario y a las reorganizaciones empresariales y los litigios de alta complejidad.</p>
+        </div>
+        <div class="plate pl" aria-hidden="true" style="min-height:230px"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
       </div>
-
-      <div class="areas">
-        <article class="area">
-          <div>
-            <div class="idx">01</div>
-            <h3>Tributario</h3>
-          </div>
-          <div>
-            <p class="intro">Abordamos reestructuraciones y controversias tributarias mediante un trabajo conjunto entre abogados y profesionales de contabilidad.</p>
-            <ul>
-              <li>Reestructuraciones empresariales y análisis de sus efectos tributarios.</li>
-              <li>Representación en juicios tributarios.</li>
-              <li>Planificación tributaria y evaluación de contingencias.</li>
-              <li>Asistencia en fiscalizaciones y procedimientos ante el Servicio de Impuestos Internos.</li>
-              <li>Reclamaciones contra liquidaciones, giros y resoluciones tributarias.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="area">
-          <div>
-            <div class="idx">02</div>
-            <h3>Corporativo</h3>
-          </div>
-          <div>
-            <p class="intro">Intervenimos en fusiones y divisiones de sociedades, coordinando sus aspectos jurídicos, tributarios y contables.</p>
-            <ul>
-              <li>Fusiones y divisiones.</li>
-              <li>Constitución, modificación y transformación de sociedades.</li>
-              <li>Redacción y negociación de contratos comerciales.</li>
-              <li>Pactos de accionistas y acuerdos entre socios.</li>
-              <li>Compraventa de acciones y derechos sociales.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="area">
-          <div>
-            <div class="idx">03</div>
-            <h3>Inmobiliario</h3>
-          </div>
-          <div>
-            <p class="intro">Acompañamos la adquisición, venta y arrendamiento de inmuebles, desde la revisión de sus antecedentes legales hasta la preparación y negociación de los contratos que formalizan cada operación.</p>
-            <ul>
-              <li>Estudios de títulos y revisión de antecedentes de dominio.</li>
-              <li>Preparación y negociación de promesas, compraventas y arrendamientos.</li>
-              <li>Constitución de hipotecas, servidumbres y otras cargas sobre inmuebles.</li>
-              <li>Estructuración jurídica de operaciones inmobiliarias.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="area">
-          <div>
-            <div class="idx">04</div>
-            <h3>Litigios y arbitrajes</h3>
-          </div>
-          <div>
-            <p class="intro">Representamos a nuestros clientes en juicios de alta complejidad y procedimientos arbitrales.</p>
-            <ul>
-              <li>Litigios de alta complejidad.</li>
-              <li>Arbitrajes.</li>
-              <li>Controversias civiles y comerciales.</li>
-              <li>Conflictos derivados de contratos y relaciones societarias.</li>
-              <li>Interposición y defensa de recursos ante tribunales superiores.</li>
-              <li>Negociación de acuerdos para poner término a disputas.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="area">
-          <div>
-            <div class="idx">05</div>
-            <h3>Contabilidad y auditoría</h3>
-          </div>
-          <div>
-            <p class="intro">Prestamos servicios de contabilidad y auditoría, y apoyamos el análisis tributario y las operaciones corporativas, especialmente fusiones y divisiones.</p>
-            <ul>
-              <li>Apoyo contable en reestructuraciones empresariales.</li>
-              <li>Registro y mantención de la contabilidad.</li>
-              <li>Preparación de balances y estados financieros.</li>
-              <li>Cierres mensuales y anuales.</li>
-              <li>Elaboración de declaraciones de impuestos y declaraciones juradas.</li>
-              <li>Revisión y regularización de antecedentes contables.</li>
-              <li>Auditoría de información contable y financiera.</li>
-            </ul>
-          </div>
-        </article>
+      <div class="aidx">
+        <button type="button" data-jump="a1"><span class="n">01</span><span class="t">Tributario</span></button>
+        <button type="button" data-jump="a2"><span class="n">02</span><span class="t">Corporativo</span></button>
+        <button type="button" data-jump="a3"><span class="n">03</span><span class="t">Inmobiliario</span></button>
+        <button type="button" data-jump="a4"><span class="n">04</span><span class="t">Litigios y arbitrajes</span></button>
+        <button type="button" data-jump="a5"><span class="n">05</span><span class="t">Contabilidad y auditoría</span></button>
       </div>
+    </div>
+  </section>
+
+  <section class="band white" style="padding-top:0">
+    <div class="wrap">
+
+      <article class="area" id="a1">
+        <div class="txt">
+          <div class="hd"><span class="n">01</span><h3>Tributario</h3></div>
+          <p class="d">Abordamos reestructuraciones y controversias tributarias mediante un trabajo conjunto entre abogados y profesionales de contabilidad.</p>
+          <ul>
+            <li>Reestructuraciones empresariales y análisis de sus efectos tributarios.</li>
+            <li>Representación en juicios tributarios.</li>
+            <li>Planificación tributaria y evaluación de contingencias.</li>
+            <li>Asistencia en fiscalizaciones y procedimientos ante el Servicio de Impuestos Internos.</li>
+            <li>Reclamaciones contra liquidaciones, giros y resoluciones tributarias.</li>
+          </ul>
+          <div class="disc"><span class="chip on"><i></i> Derecho</span><span class="chip on"><i></i> Contabilidad</span></div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+      </article>
+
+      <article class="area" id="a2">
+        <div class="txt">
+          <div class="hd"><span class="n">02</span><h3>Corporativo</h3></div>
+          <p class="d">Intervenimos en fusiones y divisiones de sociedades, coordinando sus aspectos jurídicos, tributarios y contables.</p>
+          <ul>
+            <li>Fusiones y divisiones.</li>
+            <li>Constitución, modificación y transformación de sociedades.</li>
+            <li>Redacción y negociación de contratos comerciales.</li>
+            <li>Pactos de accionistas y acuerdos entre socios.</li>
+            <li>Compraventa de acciones y derechos sociales.</li>
+          </ul>
+          <div class="disc"><span class="chip on"><i></i> Derecho</span><span class="chip on"><i></i> Contabilidad</span></div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+      </article>
+
+      <article class="area" id="a3">
+        <div class="txt">
+          <div class="hd"><span class="n">03</span><h3>Inmobiliario</h3></div>
+          <p class="d">Acompañamos la adquisición, venta y arrendamiento de inmuebles, desde la revisión de sus antecedentes legales hasta la preparación y negociación de los contratos que formalizan cada operación.</p>
+          <ul>
+            <li>Estudios de títulos y revisión de antecedentes de dominio.</li>
+            <li>Preparación y negociación de promesas, compraventas y arrendamientos.</li>
+            <li>Constitución de hipotecas, servidumbres y otras cargas sobre inmuebles.</li>
+            <li>Estructuración jurídica de operaciones inmobiliarias.</li>
+          </ul>
+          <div class="disc"><span class="chip on"><i></i> Derecho</span><span class="chip"><i></i> Contabilidad</span></div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+      </article>
+
+      <article class="area" id="a4">
+        <div class="txt">
+          <div class="hd"><span class="n">04</span><h3>Litigios y arbitrajes</h3></div>
+          <p class="d">Representamos a nuestros clientes en juicios de alta complejidad y procedimientos arbitrales.</p>
+          <ul>
+            <li>Litigios de alta complejidad.</li>
+            <li>Arbitrajes.</li>
+            <li>Controversias civiles y comerciales.</li>
+            <li>Conflictos derivados de contratos y relaciones societarias.</li>
+            <li>Interposición y defensa de recursos ante tribunales superiores.</li>
+            <li>Negociación de acuerdos para poner término a disputas.</li>
+          </ul>
+          <div class="disc"><span class="chip on"><i></i> Derecho</span><span class="chip"><i></i> Contabilidad</span></div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+      </article>
+
+      <article class="area" id="a5">
+        <div class="txt">
+          <div class="hd"><span class="n">05</span><h3>Contabilidad y auditoría</h3></div>
+          <p class="d">Prestamos servicios de contabilidad y auditoría, y apoyamos el análisis tributario y las operaciones corporativas, especialmente fusiones y divisiones.</p>
+          <ul>
+            <li>Apoyo contable en reestructuraciones empresariales.</li>
+            <li>Registro y mantención de la contabilidad.</li>
+            <li>Preparación de balances y estados financieros.</li>
+            <li>Cierres mensuales y anuales.</li>
+            <li>Elaboración de declaraciones de impuestos y declaraciones juradas.</li>
+            <li>Revisión y regularización de antecedentes contables.</li>
+            <li>Auditoría de información contable y financiera.</li>
+          </ul>
+          <div class="disc"><span class="chip"><i></i> Derecho</span><span class="chip on"><i></i> Contabilidad</span></div>
+        </div>
+        <div class="plate pl" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+      </article>
+
     </div>
   </section>
 </div>
 
 <!-- ===================== EQUIPO ===================== -->
-<div class="page" id="page-team" hidden>
-  <section class="band white">
+<div class="page" id="p-equipo" hidden>
+  <section class="band pale">
     <div class="wrap">
-      <div class="eyebrow">Equipo</div>
-      <h2 class="sec">Quiénes trabajarán en su encargo</h2>
-      <p class="lead" style="margin-top:20px">Cada encargo se asume con el conocimiento de las dos disciplinas que integran la firma.</p>
+      <div class="eyebrow">03 <span class="sep">/</span> Personas</div>
+      <h2 class="big">Nuestro equipo</h2>
+      <p class="sub2">Dedicación y rigor en cada encargo.</p>
 
-      <div class="tmplnote" style="margin-top:34px;margin-bottom:34px">
-        <b>Ficha pendiente de completar</b>
-        <p>Las fichas siguen el formato acordado: áreas de práctica, educación, experiencia laboral e idiomas. Los campos marcados como pendientes se completan con la información que envíe cada integrante. La última tarjeta muestra una ficha completa a modo de referencia del formato.</p>
-      </div>
+      <div class="team">
+        <button class="pc" type="button" data-go="perfil">
+          <span class="ph"><span>DA</span><em>Fotografía por recibir</em></span>
+          <span class="in">
+            <h3>Diego Alarcón Sánchez</h3>
+            <span class="rl">Abogado &middot; Área Judicial</span>
+            <span class="vp">Ver perfil &#8599;</span>
+          </span>
+        </button>
 
-      <div class="people">
-        <article class="person">
-          <div class="portrait"><span>RC</span><div class="ph">Fotografía pendiente</div></div>
-          <div class="info">
+        <div class="pc" style="cursor:default">
+          <span class="ph"><span>RC</span><em>Por confirmar</em></span>
+          <span class="in">
             <h3>Rodrigo Cataldo</h3>
-            <div class="role">Socio &middot; Abogado</div>
-            <div class="mail">rcataldo@abogadosesc.cl</div>
-            <dl class="fields">
-              <div class="field"><dt>Áreas de práctica</dt><dd>Tributario, corporativo, inmobiliario y litigios y arbitrajes.</dd></div>
-              <div class="field"><dt>Educación</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Experiencia laboral</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Idiomas</dt><dd><span class="pend">Por confirmar</span></dd></div>
-            </dl>
-          </div>
-        </article>
+            <span class="rl">Socio &middot; Abogado</span>
+            <span class="vp" style="color:var(--ink-3)">Ficha pendiente</span>
+          </span>
+        </div>
 
-        <article class="person">
-          <div class="portrait"><span>OR</span><div class="ph">Fotografía pendiente</div></div>
-          <div class="info">
+        <div class="pc" style="cursor:default">
+          <span class="ph"><span>OR</span><em>Por confirmar</em></span>
+          <span class="in">
             <h3>Octavio del Río</h3>
-            <div class="role">Socio &middot; Contabilidad y auditoría</div>
-            <div class="mail">odelrio@abogadosesc.cl</div>
-            <dl class="fields">
-              <div class="field"><dt>Áreas de práctica</dt><dd>Contabilidad y auditoría, y tributario.</dd></div>
-              <div class="field"><dt>Educación</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Experiencia laboral</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Idiomas</dt><dd><span class="pend">Por confirmar</span></dd></div>
-            </dl>
-          </div>
-        </article>
+            <span class="rl">Socio &middot; Contabilidad y auditoría</span>
+            <span class="vp" style="color:var(--ink-3)">Ficha pendiente</span>
+          </span>
+        </div>
+      </div>
+      <p class="tnote">Las fichas de los socios se completan con la información que cada uno envíe, en el mismo formato de la de Diego Alarcón.</p>
+    </div>
+  </section>
+</div>
 
-        <article class="person">
-          <div class="portrait"><span>&nbsp;</span><div class="ph">Integrante por definir</div></div>
-          <div class="info">
-            <h3 style="color:var(--ink-3)">Nombre del integrante</h3>
-            <div class="role" style="color:var(--ink-3)">Cargo</div>
-            <dl class="fields">
-              <div class="field"><dt>Áreas de práctica</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Educación</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Experiencia laboral</dt><dd><span class="pend">Por confirmar</span></dd></div>
-              <div class="field"><dt>Idiomas</dt><dd><span class="pend">Por confirmar</span></dd></div>
-            </dl>
-          </div>
-        </article>
+<!-- ===================== PERFIL ===================== -->
+<div class="page" id="p-perfil" hidden>
+  <section class="band pale" style="padding-top:0">
+    <div class="wrap">
+      <p class="bc"><b data-go="equipo">Equipo</b> &nbsp;/&nbsp; Diego Alarcón Sánchez</p>
+      <div class="prof">
+        <div>
+          <div class="ph"><span>DA</span><em>Fotografía por recibir</em></div>
+          <h2>Diego Alarcón Sánchez</h2>
+          <p class="rl">Abogado &middot; Área Judicial</p>
+          <button class="back" type="button" data-go="equipo">&larr; Volver al equipo</button>
+        </div>
 
-        <article class="person" style="border-color:var(--accent)">
-          <div class="portrait" style="background:var(--accent-soft)"><span>AB</span><div class="ph" style="color:var(--accent)">Ficha de ejemplo</div></div>
-          <div class="info">
-            <h3>Asociado senior</h3>
-            <div class="role">Ejemplo del formato</div>
-            <dl class="fields">
-              <div class="field"><dt>Áreas de práctica</dt><dd>Tributario y litigios y arbitraje.</dd></div>
-              <div class="field"><dt>Educación</dt><dd><ul>
-                <li>Licenciatura en ciencias jurídicas, Universidad Diego Portales (2021)</li>
-                <li>Diplomado en arbitraje nacional y comercial internacional, Universidad de Chile (2023)</li>
-              </ul></dd></div>
-              <div class="field"><dt>Experiencia laboral</dt><dd><ul>
-                <li>Procurador, Morales y Besa (2017&ndash;2019)</li>
-                <li>Asociado senior, Cataldo del Río (2026&ndash;actualidad)</li>
-              </ul></dd></div>
-              <div class="field"><dt>Idiomas</dt><dd>Español e inglés.</dd></div>
-            </dl>
+        <div class="blocks">
+          <div class="blk">
+            <span class="n">01</span>
+            <div>
+              <h3>Áreas de práctica</h3>
+              <p class="pr">Tributario <span class="pipe">|</span> Inmobiliario <span class="pipe">|</span> Litigios y arbitrajes</p>
+            </div>
           </div>
-        </article>
+
+          <div class="blk">
+            <span class="n">02</span>
+            <div>
+              <h3>Educación</h3>
+              <ol>
+                <li><b>Licenciatura en Ciencias Jurídicas y Sociales</b><span>Universidad Diego Portales (2021)</span></li>
+                <li><b>Título de abogado</b><span>Excelentísima Corte Suprema (2022)</span></li>
+                <li><b>Diplomado Arbitraje Nacional y Comercial Internacional</b><span>Universidad de Chile y CAM Santiago (2023)</span></li>
+                <li><b>Diplomado en Litigación y Fiscalización Tributaria</b><span>Pontificia Universidad Católica de Valparaíso (2026, en curso)</span></li>
+                <li><b>Curso Inteligencia Artificial y Derecho</b><span>Universidad Diego Portales (2025)</span></li>
+                <li><b>Curso Prompting Legal</b><span>Pontificia Universidad Católica de Chile (2025)</span></li>
+                <li><b>Curso Alegatos ante Tribunales Orales y Tribunales Superiores de Justicia</b><span>Pontificia Universidad Católica de Chile (2024)</span></li>
+                <li><b>Curso Derecho de Obras Públicas</b><span>Pontificia Universidad Católica de Chile (2023)</span></li>
+                <li><b>Curso Problemas Actuales del Derecho de Contratos</b><span>Universidad de Chile (2023)</span></li>
+                <li><b>Curso Tendencias Jurisprudenciales Recientes de Derecho Privado Patrimonial</b><span>Universidad de Chile (2022)</span></li>
+                <li><b>Curso Regulación del Agua</b><span>Universidad de Chile (2022)</span></li>
+                <li><b>Minor en Ciencias Sociales</b><span>Universidad Diego Portales (2022)</span></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="blk">
+            <span class="n">03</span>
+            <div>
+              <h3>Experiencia laboral</h3>
+              <ol>
+                <li><b>Abogado del Área Judicial</b><span>Cataldo del Río Abogados y Auditores (2026&ndash;actualidad)</span></li>
+                <li><b>Juez árbitro</b><span>Nómina de la Corte de Apelaciones de Santiago (2025&ndash;actualidad)</span></li>
+                <li><b>Asociado</b><span>López, Sanhueza, Stitchkin, Araneda, Capella &amp; Cataldo Abogados (2024&ndash;2026 y 2021&ndash;2023)</span></li>
+                <li><b>Actuario del árbitro Orlando Palominos Aravena</b><span>CAM Santiago (2024&ndash;2025)</span></li>
+                <li><b>Asociado</b><span>Fleischmann &amp; Román Abogados (2023)</span></li>
+                <li><b>Asociado</b><span>Araya y Cía. Abogados (2021)</span></li>
+                <li><b>Procurador de investigación</b><span>Morales y Besa (2018&ndash;2020)</span></li>
+                <li><b>Pasante</b><span>Barros &amp; Errázuriz, área Inmobiliario-Telecomunicaciones (2018)</span></li>
+                <li><b>Pasante</b><span>Gómez, Pallavicini y García Abogados (2018)</span></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="blk">
+            <span class="n">04</span>
+            <div>
+              <h3>Idiomas</h3>
+              <p class="pr">Español (nativo) <span class="pipe">|</span> Inglés (intermedio)</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 </div>
 
 <!-- ===================== CONTACTO ===================== -->
-<div class="page" id="page-contact" hidden>
-  <section class="band white">
-    <div class="wrap split">
-      <div>
-        <div class="eyebrow">Contacto</div>
-        <h2 class="sec">Conversemos sobre su asunto</h2>
-        <p style="margin-top:19px;color:var(--ink-2)">Revisamos cada consulta antes de responder, para que la primera conversación sea útil.</p>
-        <div class="cdata">
-          <div><div class="k">Oficina</div><div class="v"><span class="pend">Dirección por confirmar</span><br>Santiago, Chile</div></div>
-          <div><div class="k">Correo</div><div class="v">contacto@abogadosesc.cl</div></div>
-          <div><div class="k">Teléfono</div><div class="v"><span class="pend">Por confirmar</span></div></div>
-          <div><div class="k">Horario</div><div class="v">Lunes a viernes, 9:00 a 18:00</div></div>
+<div class="page" id="p-contacto" hidden>
+  <div class="cgrid">
+    <div class="plate" aria-hidden="true"><i class="p2"></i><i class="p1"></i><i class="p3"></i><i class="gl"></i></div>
+    <div class="cform">
+      <div class="num">04.</div>
+      <div class="rl2"></div>
+      <h2>Conversemos.<br>Cada asunto es <b>único.</b></h2>
+      <form id="cf" novalidate>
+        <div class="fg">
+          <div><label for="f1">Nombre</label><input id="f1" name="nombre" type="text" autocomplete="name" required></div>
+          <div><label for="f2">Correo electrónico</label><input id="f2" name="correo" type="email" autocomplete="email" required></div>
+          <div class="full"><label for="f3">Asunto</label><input id="f3" name="asunto" type="text"></div>
+          <div class="full"><label for="f4">Mensaje</label><textarea id="f4" name="mensaje" required></textarea></div>
+          <div class="full"><button class="btn dk" type="submit">Enviar mensaje <span aria-hidden="true">&#8599;</span></button></div>
         </div>
-      </div>
-      <div>
-        <form class="cform" id="cform" novalidate>
-          <div><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
-          <div><label for="f-correo">Correo</label><input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
-          <div><label for="f-tel">Teléfono</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
-          <div><label for="f-area">Materia</label>
-            <select id="f-area" name="area">
-              <option>Tributario</option>
-              <option>Corporativo</option>
-              <option>Inmobiliario</option>
-              <option>Litigios y arbitrajes</option>
-              <option>Contabilidad y auditoría</option>
-              <option>Otra materia</option>
-            </select>
-          </div>
-          <div class="full"><label for="f-msg">Su consulta</label><textarea id="f-msg" name="msg" required></textarea></div>
-          <div class="full"><button class="btn dark" type="submit">Enviar consulta</button></div>
-          <p class="full" style="font-size:13.5px;color:var(--ink-3)">En esta versión de borrador el formulario no envía ni almacena datos.</p>
-        </form>
-        <div class="sent" id="sent" hidden>Gracias por escribir. En el sitio definitivo esta consulta llegaría a contacto@abogadosesc.cl.</div>
-      </div>
+      </form>
+      <div class="sent" id="ok" hidden>Se abrirá tu programa de correo con el mensaje listo para enviar. Si no se abre, escríbenos directamente a <b>contacto@cataldodelrio.cl</b>.</div>
+      <p class="cdata">Santiago, Chile<br>Datos de contacto por confirmar</p>
     </div>
-  </section>
+  </div>
 </div>
 
 </main>
 
-<footer class="site">
+<footer class="end">
   <div class="wrap">
-    <div class="fb">
-      <b>CATALDO DEL RÍO</b><i>DERECHO Y CONTABILIDAD</i>
-      <p style="margin-top:20px;max-width:40ch">Firma multidisciplinaria que integra el Derecho y la contabilidad en una misma organización.</p>
-    </div>
-    <div>
-      <h4>Áreas de práctica</h4>
-      <ul>
-        <li>Tributario</li>
-        <li>Corporativo</li>
-        <li>Inmobiliario</li>
-        <li>Litigios y arbitrajes</li>
-        <li>Contabilidad y auditoría</li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contacto</h4>
-      <ul>
-        <li>Santiago, Chile</li>
-        <li>contacto@abogadosesc.cl</li>
-        <li>Lunes a viernes, 9:00 a 18:00</li>
-      </ul>
-    </div>
-  </div>
-  <div class="legal">
-    <div class="wrap">
-      <span>&copy; 2026 Cataldo del Río</span>
-      <span>abogadosesc.cl</span>
-    </div>
+    <span class="wm2"><b>CATALDO &mdash; DEL RÍO</b><i>ABOGADOS AUDITORES</i></span>
+    <span class="ln"></span>
+    <span class="mt">Santiago, Chile</span>
+    <span class="mt"><b>cataldodelrio.cl</b></span>
   </div>
 </footer>
 
 <script>
 (function(){
-  var pages = ['home','firm','areas','team','contact'];
+  var pages = ['home','firma','areas','equipo','perfil','contacto'];
 
-  function go(id){
+  // La dirección a la que llega el correo del formulario. Debe existir como
+  // casilla o alias en Microsoft 365, o los mensajes rebotan.
+  var MAIL = 'contacto@cataldodelrio.cl';
+
+  function setHash(id){
+    var frag = '#' + (id === 'home' ? 'inicio' : id);
+    if (window.location.hash === frag) { return; }
+    if (window.history && window.history.pushState) { window.history.pushState(null, '', frag); }
+    else { window.location.hash = frag; }
+  }
+
+  function go(id, silent){
     if (pages.indexOf(id) === -1) { id = 'home'; }
     for (var i = 0; i < pages.length; i++) {
-      var el = document.getElementById('page-' + pages[i]);
+      var el = document.getElementById('p-' + pages[i]);
       if (el) { el.hidden = (pages[i] !== id); }
     }
-    var btns = document.querySelectorAll('nav.main button');
-    for (var j = 0; j < btns.length; j++) {
-      if (btns[j].getAttribute('data-go') === id) { btns[j].setAttribute('aria-current','page'); }
-      else { btns[j].removeAttribute('aria-current'); }
+    var nb = document.querySelectorAll('nav.main button');
+    var mark = (id === 'perfil') ? 'equipo' : id;
+    for (var j = 0; j < nb.length; j++) {
+      if (nb[j].getAttribute('data-go') === mark) { nb[j].setAttribute('aria-current','page'); }
+      else { nb[j].removeAttribute('aria-current'); }
     }
     var nav = document.getElementById('nav');
     if (nav) { nav.classList.remove('open'); }
     var bg = document.getElementById('burger');
     if (bg) { bg.setAttribute('aria-expanded','false'); }
+    if (!silent) { setHash(id); }
     window.scrollTo(0, 0);
   }
 
+  function fromHash(){
+    var h = (window.location.hash || '').replace('#','');
+    if (h === 'inicio') { h = 'home'; }
+    if (pages.indexOf(h) !== -1) { go(h, true); }
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
   var gos = document.querySelectorAll('[data-go]');
   for (var k = 0; k < gos.length; k++) {
+    (function(el){ el.addEventListener('click', function(){ go(el.getAttribute('data-go')); }); })(gos[k]);
+  }
+
+  var jumps = document.querySelectorAll('[data-jump]');
+  for (var q = 0; q < jumps.length; q++) {
     (function(el){
-      el.addEventListener('click', function(e){ e.preventDefault(); go(el.getAttribute('data-go')); });
-    })(gos[k]);
+      el.addEventListener('click', function(){
+        var t = document.getElementById(el.getAttribute('data-jump'));
+        if (t) { t.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    })(jumps[q]);
   }
 
   var burger = document.getElementById('burger');
@@ -1012,63 +757,48 @@ footer.site ul{list-style:none;display:grid;gap:6px}
     });
   }
 
-  // ---- selector de propuesta (solo para la presentación) ----
-  var optBtns = document.querySelectorAll('.optbar button');
-  for (var o = 0; o < optBtns.length; o++) {
-    (function(b){
-      b.addEventListener('click', function(){
-        document.documentElement.setAttribute('data-opt', b.getAttribute('data-opt'));
-        for (var q = 0; q < optBtns.length; q++) {
-          optBtns[q].setAttribute('aria-pressed', String(optBtns[q] === b));
-        }
-        window.scrollTo(0, 0);
-      });
-    })(optBtns[o]);
-  }
+  var nx = document.getElementById('noteX');
+  if (nx) { nx.addEventListener('click', function(){ document.getElementById('note').hidden = true; }); }
 
-  // ---- portada por capítulos (opción 2) ----
-  var track = document.getElementById('cTrack');
-  if (track) {
-    var dots = document.getElementById('cDots').querySelectorAll('button');
-    var total = track.children.length;
-    var at = 0;
-    function show(i){
-      at = (i + total) % total;
-      track.style.transform = 'translateX(' + (-at * 100) + '%)';
-      for (var d = 0; d < dots.length; d++) {
-        if (d === at) { dots[d].setAttribute('aria-current','true'); }
-        else { dots[d].removeAttribute('aria-current'); }
-      }
+  // carrusel del titular
+  var sl = document.querySelectorAll('.hsl');
+  var at = 0;
+  function show(i){
+    at = (i + sl.length) % sl.length;
+    for (var s = 0; s < sl.length; s++) {
+      if (s === at) { sl[s].classList.add('on'); } else { sl[s].classList.remove('on'); }
     }
-    document.getElementById('cPrev').addEventListener('click', function(){ show(at - 1); });
-    document.getElementById('cNext').addEventListener('click', function(){ show(at + 1); });
-    for (var e = 0; e < dots.length; e++) {
-      (function(idx){ dots[idx].addEventListener('click', function(){ show(idx); }); })(e);
-    }
-    document.addEventListener('keydown', function(ev){
-      if (document.documentElement.getAttribute('data-opt') !== '2') { return; }
-      var home = document.getElementById('page-home');
-      if (!home || home.hidden) { return; }
-      if (ev.key === 'ArrowRight') { show(at + 1); }
-      if (ev.key === 'ArrowLeft')  { show(at - 1); }
-    });
+    document.getElementById('hcnt').textContent = '0' + (at + 1) + ' — 0' + sl.length;
   }
+  document.getElementById('hp').addEventListener('click', function(){ show(at - 1); });
+  document.getElementById('hn').addEventListener('click', function(){ show(at + 1); });
+  document.addEventListener('keydown', function(e){
+    var h = document.getElementById('p-home');
+    if (!h || h.hidden) { return; }
+    if (e.key === 'ArrowRight') { show(at + 1); }
+    if (e.key === 'ArrowLeft')  { show(at - 1); }
+  });
 
-  var cn = document.getElementById('closeNotice');
-  if (cn) {
-    cn.addEventListener('click', function(){
-      var n = document.getElementById('notice');
-      if (n) { n.hidden = true; }
-    });
-  }
-
-  var form = document.getElementById('cform');
-  if (form) {
-    form.addEventListener('submit', function(e){
+  var cf = document.getElementById('cf');
+  if (cf) {
+    cf.addEventListener('submit', function(e){
       e.preventDefault();
-      form.hidden = true;
-      var s = document.getElementById('sent');
-      if (s) { s.hidden = false; }
+      var g = function(sel){ var el = cf.querySelector(sel); return el ? el.value.trim() : ''; };
+      var nombre = g('[name=nombre]'), correo = g('[name=correo]'), mensaje = g('[name=mensaje]');
+      if (!nombre || !correo || !mensaje) {
+        var falta = cf.querySelector(!nombre ? '[name=nombre]' : (!correo ? '[name=correo]' : '[name=mensaje]'));
+        if (falta) { falta.focus(); }
+        return;
+      }
+      var cuerpo = 'Nombre: ' + nombre + '\n'
+                 + 'Correo: ' + correo + '\n\n'
+                 + mensaje;
+      var asunto = g('[name=asunto]') || 'Consulta desde el sitio web';
+      cf.hidden = true;
+      document.getElementById('ok').hidden = false;
+      window.location.href = 'mailto:' + MAIL
+        + '?subject=' + encodeURIComponent(asunto)
+        + '&body=' + encodeURIComponent(cuerpo);
     });
   }
 })();
